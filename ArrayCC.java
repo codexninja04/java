@@ -1,0 +1,57 @@
+public class ArrayCC {
+    /*public static void main(String args[]){
+        int marks[] = new int[20];
+        Scanner sc = new Scanner(System.in);
+        marks[0] = sc.nextInt();
+        marks[1] = sc.nextInt();
+        marks[2] = sc.nextInt();
+        System.out.println("Phy :" + marks[0]);
+        System.out.println("Chem :" + marks[1]);
+        System.out.println("Math :" + marks[2]);
+        marks[2] = 100;
+        System.out.println("Math :" + marks[2]);
+        sc.close();
+    }*/
+
+// Finding the Index Value
+
+    /*public static int linearSearch(int number[], int key){
+        for(int i = 0; i < number.length; i++){
+            if (number [i] == key){
+                return i;
+            }
+        }
+        return -1;
+    }
+    public static void main(String args[]){
+        int number[] = {2,4,6,8,10,12,14,16};
+        int key = 10;
+        int index = linearSearch(number, key);
+        if(index == -1){
+            System.out.print("NOT INDEX");
+        }else{
+            System.out.print("IN AT INDEX :"  + index);
+        }
+    }*/
+
+// Find Larghest and Smallest Value
+
+    public static int getlargest(int numbers[]){
+        int largest = Integer.MIN_VALUE;
+        int smallest = Integer.MAX_VALUE;
+        for(int i = 0; i < numbers.length; i++){
+            if(largest < numbers[i]){
+                largest = numbers[i];
+            }
+            if(smallest > numbers[i]){
+                smallest = numbers[i];
+            }
+        }
+        System.out.println("Smallest Value is : " + smallest);
+        return largest;
+    }
+    public static void main(String args[]){
+        int numbers[] = {2,4,6,8,10,12,14,16};
+        System.out.print("Largest Value is :" + getlargest(numbers));
+    }   
+}
